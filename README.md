@@ -58,7 +58,7 @@ pip install opencv-python numpy matplotlib
 
 **Output:** Passport-size photograph with sunglasses placed over the eyes.
 
-<<img width="1612" height="492" alt="image" src="https://github.com/user-attachments/assets/bf387a3e-9f6f-4525-8a2a-562ef4d94373" />
+<img width="1612" height="492" alt="image" src="https://github.com/user-attachments/assets/bf387a3e-9f6f-4525-8a2a-562ef4d94373" />
 
 
 
