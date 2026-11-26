@@ -1,7 +1,7 @@
 # Workshop -1 Adding Sunglasses to Your Passport Photo Using OpenCV
 
-**Name :** Sharan Kumar G  
-**Reg No:** 212224230260
+**Name :** MIDHUN S
+**Reg No:** 212224230158
 
 ## 1. Aim
 
@@ -51,12 +51,14 @@ pip install opencv-python numpy matplotlib
 
 **Input:** Original passport-size photograph and sunglasses image.
 
-<img width="447" height="546" alt="image" src="https://github.com/user-attachments/assets/e05e31cc-4d78-46df-9113-ae3eea3b2544" />
+<img width="552" height="372" alt="image" src="https://github.com/user-attachments/assets/e84c0eb2-3be5-4018-bf54-e49d0031bf55" />
+
 
 
 **Output:** Passport-size photograph with sunglasses placed over the eyes.
 
-<img width="1380" height="817" alt="image" src="https://github.com/user-attachments/assets/3a9fac42-8256-49cf-95f0-bb22f4f2e83e" />
+<<img width="1612" height="492" alt="image" src="https://github.com/user-attachments/assets/bf387a3e-9f6f-4525-8a2a-562ef4d94373" />
+
 
 
 
